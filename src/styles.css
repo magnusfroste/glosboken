@@ -54,7 +54,8 @@ select {
 }
 
 .safe-bottom {
-  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  /* Kottens horn (nedre vanster): lat innehallet sluta ovanfor de 80 x 80 px */
+  padding-bottom: max(1rem, calc(88px + env(safe-area-inset-bottom)));
 }
 /* Fredoka - gäller hela appen */
 html, body, button, input, select, textarea {

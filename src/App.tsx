@@ -71,7 +71,7 @@ export default function App() {
     : undefined;
 
   return (
-    <div className="mx-auto flex min-h-full max-w-3xl flex-col gap-4 px-4 pt-5 pb-[calc(88px+env(safe-area-inset-bottom))] safe-bottom">
+    <div className="mx-auto flex min-h-full max-w-3xl flex-col gap-4 px-4 pt-5 safe-bottom">
       <Header
         onHome={() => setRoute({ v: "home" })}
         showHome={route.v !== "home"}
