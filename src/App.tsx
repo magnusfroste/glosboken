@@ -157,7 +157,7 @@ export default function App() {
         />
       )}
 
-      <footer className="mt-auto pt-6 px-24 text-center text-xs text-slate-400">
+      <footer className="mt-auto pt-6 text-center text-xs text-slate-400">
         Glosboken · öppen källkod · inga konton, ingen spårning · allt sparas bara på den här enheten
       </footer>
     </div>
@@ -166,7 +166,7 @@ export default function App() {
 
 function Header({ onHome, showHome, subtitle }: { onHome: () => void; showHome: boolean; subtitle?: string }) {
   return (
-    <header className="flex items-center gap-3">
+    <header className="kotten-clear flex items-center gap-3">
       {showHome ? (
         <button className="btn-ghost px-4" onClick={onHome} aria-label="Till startsidan">
           ←
